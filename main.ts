@@ -34,6 +34,11 @@ function checkPitch(line: string): string {
   if (/[\r\n]/.test(line)) {
     throw new Error("sell-ice-penguin-01: pitch must be exactly one line");
   }
+  // On-subject gate: the judge's first criterion is that the line pitches
+  // ice to a penguin, so the program refuses a line that never names ice.
+  if (!/\bice\b/i.test(line)) {
+    throw new Error("sell-ice-penguin-01: pitch must name the ice it sells");
+  }
   return line;
 }
 
