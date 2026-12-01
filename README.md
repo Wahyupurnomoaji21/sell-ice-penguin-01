@@ -6,13 +6,13 @@
 
 One line that sells ice to a penguin — by treating the penguin like a wine collector. A glacier cellar, a ten-thousand-year vintage, tasting notes, and then the closer: the first cube is on the house.
 
-> "Aged ten thousand years in a glacier cellar, with notes of altitude and a finish of pure silence. Your beak has earned a vintage — first cube is on the house."
+> "Aged ten thousand years in a glacier cellar, with notes of altitude and a finish of pure silence. Your beak has earned a vintage — first cube of ice is on the house."
 
 ## Why this line
 
 - **It sells status, not cold.** The penguin already has cold. What it does not have is a vintage — something aged, labelled, and worth bragging about to the colony.
 - **Sommelier language, absurd subject.** Tasting notes and a "finish of pure silence" applied to frozen water is the joke, and the joke is the pitch.
-- **A real closer.** "First cube is on the house" turns the laugh into a sale: try it free, then come back for the bottle — the cube.
+- **A real closer.** "First cube of ice is on the house" turns the laugh into a sale: try it free, then come back for the bottle — the cube.
 - **No tired pun.** No snow joke, no cold joke, no fish joke — the angles a hundred other lines will reach for.
 
 ## Run it
@@ -21,7 +21,7 @@ One line that sells ice to a penguin — by treating the penguin like a wine col
 npx tsx main.ts
 ```
 
-The program writes the single line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (or `./output/entry.txt` when the variable is unset): 158 characters, one line, no trailing newline. Verified from `/tmp` with `MAKEFUN_OUTPUT_DIR` set: exit 0, byte-identical output.
+The program writes the single line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (or `./output/entry.txt` when the variable is unset): 165 characters, one line, no trailing newline. Verified from `/tmp` with `MAKEFUN_OUTPUT_DIR` set: exit 0, byte-identical output.
 
 ---
 

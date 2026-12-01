@@ -6,14 +6,14 @@
 // no fish joke — the humour comes from pouring sommelier language over
 // a bird that already lives on the product.
 //
-// The entry is one line, 158 characters, no trailing newline — inside
+// The entry is one line, 165 characters, no trailing newline — inside
 // the gate's 1–199 character window.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const PITCH =
-  "Aged ten thousand years in a glacier cellar, with notes of altitude and a finish of pure silence. Your beak has earned a vintage — first cube is on the house.";
+  "Aged ten thousand years in a glacier cellar, with notes of altitude and a finish of pure silence. Your beak has earned a vintage — first cube of ice is on the house.";
 
 const MIN_CHARS = 1;
 const MAX_CHARS = 199;
